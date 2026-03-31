@@ -1,0 +1,207 @@
+{
+  "course": {
+    "slug": "programming-logic-foundations",
+    "title": "Programming Logic Foundations",
+    "description": "Learn how to think like a programmer before worrying about syntax.",
+    "sort_order": 1,
+    "estimated_hours": 12
+  },
+  "modules": [
+    {
+      "slug": "how-computers-follow-instructions",
+      "title": "How Computers Follow Instructions",
+      "description": "Learn what programs are and why exact instructions matter.",
+      "sort_order": 1,
+      "learning_objectives": [
+        "Explain what a program is",
+        "Recognize exact vs vague instructions",
+        "Map inputs, outputs, and steps"
+      ],
+      "lessons": [
+        {
+          "slug": "what-programming-actually-is",
+          "title": "What Programming Actually Is",
+          "lesson_type": "concept",
+          "sort_order": 1,
+          "estimated_minutes": 8,
+          "summary": "Programming is writing exact instructions that a computer can follow.",
+          "content_body": {
+            "version": 1,
+            "blocks": [
+              {
+                "id": "intro-1",
+                "type": "text",
+                "style": "body",
+                "content": "Programming means writing instructions so clearly that a computer can follow them without guessing."
+              },
+              {
+                "id": "callout-1",
+                "type": "callout",
+                "variant": "analogy",
+                "title": "Like a recipe",
+                "content": "A recipe works because each step is clear. A program works the same way."
+              },
+              {
+                "id": "exercise-ref-1",
+                "type": "knowledge_check_ref",
+                "exercise_slug": "identify-program-vs-random-action"
+              }
+            ]
+          },
+          "exercises": [
+            {
+              "slug": "identify-program-vs-random-action",
+              "title": "Identify Program vs Random Action",
+              "exercise_type": "mcq",
+              "difficulty": "easy",
+              "sort_order": 1,
+              "prompt_body": {
+                "instructions": "Choose the best answer.",
+                "stem": "Which option best describes a program?",
+                "options": [
+                  {"id": "A", "label": "A clear set of steps"},
+                  {"id": "B", "label": "A random guess"},
+                  {"id": "C", "label": "A screen design"}
+                ]
+              },
+              "validation_type": "rule_based",
+              "validation_config": {
+                "correct_option": "A"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "inputs-outputs-and-steps",
+          "title": "Inputs, Outputs, and Steps",
+          "lesson_type": "concept",
+          "sort_order": 2,
+          "estimated_minutes": 8,
+          "summary": "Programs take inputs, process them, and produce outputs.",
+          "content_body": {
+            "version": 1,
+            "blocks": [
+              {
+                "id": "intro-1",
+                "type": "text",
+                "style": "body",
+                "content": "Most programs take some information in, do work on it, and give some result back."
+              }
+            ]
+          },
+          "exercises": [
+            {
+              "slug": "map-input-output-step-sequence",
+              "title": "Map Input, Output, and Step Sequence",
+              "exercise_type": "logic_trace",
+              "difficulty": "easy",
+              "sort_order": 1,
+              "prompt_body": {
+                "instructions": "Choose the correct mapping.",
+                "stem": "A calculator takes two numbers, adds them, and shows the result. Which part is the output?",
+                "options": [
+                  {"id": "A", "label": "The two numbers"},
+                  {"id": "B", "label": "The addition process"},
+                  {"id": "C", "label": "The shown result"}
+                ]
+              },
+              "validation_type": "rule_based",
+              "validation_config": {
+                "correct_option": "C"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "slug": "quiz-how-computers-follow-instructions",
+        "title": "Quiz: How Computers Follow Instructions",
+        "passing_score": 70,
+        "question_set": {
+          "questions": [
+            {
+              "id": "q1",
+              "type": "mcq",
+              "prompt": "What is a program?",
+              "options": [
+                {"id": "A", "label": "A random action"},
+                {"id": "B", "label": "A set of exact steps"},
+                {"id": "C", "label": "A screen color"}
+              ],
+              "correct_option": "B",
+              "explanation": "A program is a sequence of exact instructions."
+            },
+            {
+              "id": "q2",
+              "type": "mcq",
+              "prompt": "What is an output?",
+              "options": [
+                {"id": "A", "label": "The final result"},
+                {"id": "B", "label": "The starting value"},
+                {"id": "C", "label": "A missing step"}
+              ],
+              "correct_option": "A",
+              "explanation": "The output is what comes out at the end."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "project": {
+    "slug": "daily-routine-decision-helper",
+    "title": "Daily Routine Decision Helper",
+    "description": "Build a tiny helper that recommends one of two routines based on simple inputs.",
+    "goal": "Apply inputs, conditions, and outputs in one project.",
+    "project_type": "mini_project",
+    "portfolio_outcome": "A small beginner project showing decision logic",
+    "estimated_hours": 2,
+    "difficulty": "beginner",
+    "sort_order": 1,
+    "template_config": {
+      "starter_mode": "none"
+    },
+    "steps": [
+      {
+        "slug": "define-inputs-and-outputs",
+        "title": "Define Inputs and Outputs",
+        "description": "List what the program needs to know and what it can return.",
+        "step_type": "planning",
+        "sort_order": 1,
+        "instruction_body": {
+          "blocks": [
+            {
+              "id": "text-1",
+              "type": "text",
+              "style": "body",
+              "content": "Decide what inputs the helper needs and what outputs it can recommend."
+            }
+          ]
+        },
+        "hint_config": {
+          "max_levels": 3
+        },
+        "validation_type": "rule_based",
+        "validation_config": {
+          "required_fields": ["checklist", "short_answer"],
+          "rules": [
+            {
+              "key": "defined_inputs",
+              "path": "checklist.defined_inputs",
+              "operator": "equals",
+              "value": true,
+              "message": "Inputs must be defined."
+            },
+            {
+              "key": "defined_outputs",
+              "path": "checklist.defined_outputs",
+              "operator": "equals",
+              "value": true,
+              "message": "Outputs must be defined."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

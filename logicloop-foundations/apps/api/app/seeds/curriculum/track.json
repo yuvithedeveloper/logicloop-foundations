@@ -1,0 +1,16 @@
+{
+  "learning_path": {
+    "slug": "full-stack-beginner-path",
+    "title": "Full Stack Beginner Path",
+    "description": "A beginner-first path from logic fundamentals to a deployable full stack project.",
+    "target_persona": "career-switching beginner"
+  },
+  "track": {
+    "slug": "full-stack-foundations",
+    "title": "Full Stack Foundations",
+    "description": "Beginner-first path from logic to full stack CRUD.",
+    "difficulty_level": "beginner",
+    "estimated_hours": 80,
+    "sort_order": 1
+  }
+}
